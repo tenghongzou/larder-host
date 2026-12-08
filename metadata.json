@@ -1,0 +1,6 @@
+{
+  "name": "Larder Host",
+  "description": "Restaurant host-stand floor map, table state manager, elapsed seating timer, and walk-in waitlist board.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
